@@ -13,7 +13,6 @@
 <h3>🎯 Currently working on...</h3>
 <ul>
   <li>🔧 Building a low-latency C++ order book and market data engine</li>
-  <li>🔬 Expanding a RAG & knowledge graph pipeline for scientific literature</li>
   <li>🚤 Leading software for a competition electric boat</li>
 </ul>
 
