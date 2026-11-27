@@ -1,5 +1,5 @@
 <h1 align="center">🐈</h1>
-<p align="center"> <a href="https://www.linkedin.com/in/deepti-rao-o017/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:rao.deepti.17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> </p>
+<p align="center"> <a href="https://www.linkedin.com/in/deepti-rao-o017/"><img src="https://img.shields.io/badge/LinkedIn_blue" alt="LinkedIn"/></a> <a href="mailto:rao.deepti.17@gmail.com"><img src="https://img.shields.io/badge/Email_red" alt="Email"/></a> </p>
 <p align="center"><b>Student & Research Assistant @ Rutgers University--New Brunswick</b></p>
 
 <br>Hey! I'm Deepti. I'm an engineer and researcher interested in building AI/ML systems, scalable software, and impactful solutions. What I lack in sleep, I make up for with my rigorous work ethic and passion for creating. When I'm not curing cancer, you can catch me stargazing or at the nearest coffee shop :))  
